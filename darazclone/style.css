@@ -1,0 +1,243 @@
+body{
+    margin: 0%;
+    background-color:  whitesmoke;
+}
+header{
+        background-color:#F85606 ;
+        position: sticky;
+    top: 0px;
+    padding-top:10px ;
+}
+main{
+        margin:0px 100px ;
+
+}
+#header-menu{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 25px;
+    padding-right: 100px;
+    
+}
+.menu-list{
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 12px;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.logo{
+    width: 100px;
+    height: 40px;
+    margin-right:50px ;
+}
+#input-box{
+display: flex;
+align-items: center;
+}
+.search-box{
+    min-width: 600px;
+    height: 36px;
+    display: inline-block;
+}
+#svg-icons{
+    background-color: #FFE1D2;
+        width: 30px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    padding-left: 7px;
+}
+.search-icon{
+    width: 25px;
+    height: 25px;
+    color: #F85606  ;
+}
+#shoping-svg{
+    width: 30px; 
+    min-height: 30px;  
+    margin-left: 40px;
+    color: white; 
+}
+#daraz-logo{
+    display: flex;
+    align-items: center ;
+    margin-top: 30px;
+    margin-left:100px ;
+    padding-bottom:50px;
+
+
+}
+
+#top-ads{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.top-ad{
+    object-fit: fill;
+    height: auto;
+    width: 1200px;
+    max-width: 1300px;
+    min-width: 500px;
+    max-height: 700px;
+}
+#heading-box{
+    font-family: monospace;
+    font-size: medium;
+    font-style: oblique;
+    text-transform: capitalize;
+}
+#heading-image{
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color:  #F85606 ;
+    background-color:white;
+    border-bottom:0.2px solid black ;
+
+}
+.border-heading{
+    border: 2px solid  #F85606  ;
+}
+.ads-product{
+    max-width: 250px;
+    max-height: 200px;
+}
+.product-name{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0%;
+    margin-bottom: 10px;
+}
+del{
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        color: rgb(114, 107, 107);
+}
+ins{
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.price{
+    color: #F85606;
+    margin: 0%;
+}
+.shadow{
+    width: 70px;
+    box-shadow: 5px 5px 10px grey;
+}
+#product-images-prices{
+    display: flex;
+    align-items: center;
+}
+#product-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.product-box {
+    flex: 1 1 calc(20% - 20px);  
+    max-width: 250px;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+.peinter{
+    height: 100px;
+    width: 100px;    
+    border-top:none ;
+    border-left:none ;
+object-fit: fill;
+flex-wrap: wrap;
+
+}
+.printer-text{
+text-align: center;
+background-color: white;
+height: 150px;
+width: 150px;
+border: 1px solid beige;
+}
+.printer-text:hover{
+    box-shadow: 5px 5px 10px rgb(39, 37, 37);
+    gap: 10px;
+}
+.image-border{
+    background-color:white;
+    text-align: center;
+    padding: 15px;
+
+}
+
+.boxes{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-family:cursive ;
+    text-transform: capitalize;
+    /* gap: 20px; */
+
+}
+.grow{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        text-transform: capitalize;
+
+}
+.bottom-ads{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.footer-list{
+    display: flex;
+    align-items: center;
+}
+.footer-top{
+    height: 50px ;
+    text-align: center;
+}
+.no{
+font-family: cursive;
+text-transform: capitalize;        
+}
+.footer-item{
+
+    list-style: none;
+    padding: 0%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.footer-sections{
+    display: flex;
+    list-style: none;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    gap: 50px;
+    margin: 0%;
+    
+}
+.ads-product{
+    object-fit: fill;
+    height: 100px;
+    width: 120px;
+}
+.dowload-imge{
+    height: 100px;
+    width: 100px;
+    display: flex;
+}
+.bottom-image{
+height: 200px;
+width: 600px;
+margin-left: 20PX;
+}
+.bottom-ads{
+    margin-top: 50px;
+}
+
